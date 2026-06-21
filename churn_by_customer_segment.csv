@@ -1,0 +1,5 @@
+customer_segment,churn_rate,customers
+Enterprise,0.4338,2999
+Premium,0.402,3719
+Standard,0.3885,3737
+Basic,0.3787,4545

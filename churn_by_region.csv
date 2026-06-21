@@ -1,0 +1,6 @@
+region,churn_rate,customers
+West,0.4043,3099
+East,0.4003,2935
+North,0.4003,2993
+South,0.3961,2992
+Central,0.3885,2981
